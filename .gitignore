@@ -1,1 +1,2 @@
 *.csv
+!data/processed/zomato.csv
